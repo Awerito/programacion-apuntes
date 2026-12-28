@@ -7,7 +7,5 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Testing
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - `go test`, tests de tabla.

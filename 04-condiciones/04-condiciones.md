@@ -7,8 +7,6 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Condiciones
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - `if` / `else`, operadores lógicos y de comparación.
 - `switch`.

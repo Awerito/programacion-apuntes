@@ -7,7 +7,5 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Maps
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - Clave/valor, recorrer, verificar si existe una clave.

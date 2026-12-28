@@ -7,9 +7,7 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Paquetes y módulos
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - `go mod init`, paquetes propios.
 - Biblioteca estándar: `strings`, `strconv`, `math`, `slices`.
 - Documentar código con comentarios.

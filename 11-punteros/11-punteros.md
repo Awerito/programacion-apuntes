@@ -7,9 +7,7 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Punteros
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - `&` y `*`: modificar un valor desde una función.
 - Structs por puntero, `nil`.
 - Sin aritmética de punteros.

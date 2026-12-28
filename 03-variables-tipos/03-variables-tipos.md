@@ -7,9 +7,7 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Variables y tipos
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - `var`, `:=`, constantes.
 - Tipos básicos: `int`, `float64`, `string`, `bool`.
 - Entrada y salida con `fmt`.

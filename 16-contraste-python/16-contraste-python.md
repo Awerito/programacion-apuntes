@@ -7,7 +7,5 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Contraste con Python
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - El mismo programa en Go y en Python: tipado, sintaxis, ejecución.

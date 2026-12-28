@@ -7,8 +7,6 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Funciones
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - Parámetros, retorno, múltiples retornos.
 - Errores como valor: `value, err`.

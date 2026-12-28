@@ -7,8 +7,6 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Errores comunes y depuración
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - Errores de compilación vs errores en ejecución.
 - `panic`, índice fuera de rango, `nil`.

@@ -7,7 +7,5 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Structs
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - Tipos propios para agrupar datos.

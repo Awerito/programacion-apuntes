@@ -7,9 +7,7 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Lógica y diagramas de flujo
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - Componentes de un diagrama de flujo.
 - Pseudocódigo.
 - Seguimiento (traza) de un algoritmo a mano.

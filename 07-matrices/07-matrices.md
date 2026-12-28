@@ -7,8 +7,6 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Matrices
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - Slices de slices.
 - Recorridos por fila y columna.

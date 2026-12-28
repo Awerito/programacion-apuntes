@@ -7,8 +7,6 @@ aspectratio: 169
 colorlinks: true
 ---
 
-# Arreglos y slices
-
-## Objetivos de la Clase
+# Objetivos de la Clase
 - Arreglos de tamaño fijo vs slices.
 - `len`, `append`, `range`.
